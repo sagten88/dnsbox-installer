@@ -4,7 +4,8 @@
 
 Dnsbox laat in één overzicht de MX-, A-, SPF-, DMARC- en DKIM-records van een domein zien, met per onderdeel of het
 goed staat. Dnsbox zit in een **gesloten test**. Deze repository bevat alleen het installatiescript; de code zelf is
-nog privé. Meedoen? Neem contact op via [agtenhosting.com](https://agtenhosting.com/).
+nog privé. Meedoen? Meld je aan via
+[agtenhosting.com/tools/dnsbox](https://agtenhosting.com/tools/dnsbox/).
 
 ## Installeren
 
